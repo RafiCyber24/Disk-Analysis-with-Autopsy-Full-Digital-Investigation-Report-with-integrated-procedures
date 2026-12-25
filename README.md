@@ -1,0 +1,2 @@
+# Disk-Analysis-with-Autopsy-Full-Digital-Investigation-Report-with-integrated-procedures-
+A full digital forensic investigation report based on a coursework scenario involving suspected misuse of organisational resources. The project includes evidence preservation steps, analysis procedures, findings, and conclusions. The report integrates both the procedural workflow and the investigative results.
